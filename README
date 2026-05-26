@@ -1,0 +1,62 @@
+OPIS
+
+Program jest klasyczną jednoosobową grą Pasjans, wyświetlaną i obsługiwaną w konsoli tekstowej.
+Pasjans to jednoosobowa gra karciana, której celem jest uporządkowanie wszystkich kart według 
+koloru i wartości w czterech stosach końcowych (od asa do króla).
+Do poprawnego działania wymaga zainstalowanego intepretera języka Python.
+
+
+INSTALACJA
+
+Wymagane jest zainstalowanie w sytemie interpretera języka Python w wersji 3.11 lub nowszej,
+zgodnie z instrukcjami instalacji przedstawionymi na stronie https://www.python.org/
+lub specyficznymi dla używanego systemu operacyjnego. Program działa w systemach Windows 10/11 i Linux.
+Po ściągnięciu wszystkich plików, należy przejść do katalogu programu.
+
+
+URUCHAMIENIE GRY
+
+Aby uruchomić grę, należy otworzyć konsolę tekstową i przejść do katalogu programu.
+Następnie aby należy wydać komendę:
+   $ python main.py
+W zależności od używanego systemu operacyjnego i sposobu instalacji, 
+komenda uruchamiająca interpreter Pythona może mieć różne nazwy, np.: 
+python.exe, py, python3, itp.
+Proszę skorzystać z dokumentacji instalacji interpretera Python.
+
+Terminal w którym uruchamiana jest gra musi mieć rozmiar co najmniej 45x100 znaków.
+Jeśli terminal będzie zbyt mały, program zakończy się i wypisze stosowny komunikat.
+należy wtedy powiększyć rozmiar terminala i uruchomić ponownie grę.
+
+Domyślnie gra używa kolorowych czcionek w celu poprawienia estetyki i przejrzystości.
+Jeśli jednak w używanym terminalu będzie problem z wyświetlaniem kolorów, można grę uruchomić
+w trybie bez kolorów:
+   $ python main.py -bw
+
+W pliku config.json znajduje się kilka ustawień gry, które użykownik może zmieniać przed
+uruchomieniem programu.
+
+
+STROWANIE I ROZGRYWKA
+
+Po uruchomieniu gry, na każdym jej etapie w dolnej części ekranu wyświetlana jest lista możliwych
+do podjęcia przez użytkownika akcji wraz z opisem. Wyświetlane instrukcje są wystarczające do swobodnego 
+poruszania się po grze. Należy postępować zgodnie z wyświetlanymi instrukcjami. Aby wybrać odpowiednią
+akcję, należy nacisnać na klawiaturze klawisz z literą wyświetlaną przed instrukcją. Aby wybrać odpowiedni stos
+kart, należy wprowadzić jego numer (1-7) lub literę (A-B).
+
+W każdej chwili użytkownik może natychmiast zakończyć program wciskając na klawiaturze klawisz "End".
+
+
+DOKUMENTACJA KODU
+
+Opis opis poszczególnych klas i metod znajduje się w formie komentarzy w kodzie programu.
+Metody wykonujące oczywiste akcje nie zostały objęte dodatkowym komentarzem w kodzie.
+
+
+AUTOR
+
+Tymoteusz Lorenowicz
+tymek.lorenowicz@gmail.com
+I Liceum Ogólnokształcące im. ks. Stanisława Konarskiego w Rzeszowie
+

@@ -14,8 +14,11 @@ if __name__ == "__main__":
         config['kolory'] = False
 
     try:
-        rozgrywka = Rozgrywka(config)
-        rozgrywka.start()
+        while True:
+            rozgrywka = Rozgrywka(config)
+            powtorka = rozgrywka.start()
+            if not powtorka:
+                break
     except KeyboardInterrupt:
         pass
 
